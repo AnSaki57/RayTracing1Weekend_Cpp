@@ -7,8 +7,7 @@ int main() {
     int image_width = 300;
     int image_height = 300;
 
-    std::cout << image_width << " " << image_height << std::endl;
-    std::cout << "255\n";
+    std::cout << image_width << " " << image_height << "\n255\n";
 
     for (int i = 0; i < image_height; i++) {
         for (int j = 0; j < image_width; j++) {
